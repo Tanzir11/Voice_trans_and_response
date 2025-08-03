@@ -1,0 +1,10 @@
+google-cloud-speech
+textual
+numpy
+pyaudio
+pydub
+sounddevice
+openai[realtime]
+motor
+langchain_community
+duckduckgo-search
